@@ -1,3 +1,5 @@
+//Stack implementation using linked list
+
 class StackClass {
     static class Node {
         int data;
